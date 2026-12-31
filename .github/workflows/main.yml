@@ -19,6 +19,6 @@ jobs:
           echo v1 > app/src/main/assets/model-en-us/uuid
       - run: gradle assembleDebug --stacktrace
         env:
-          GEMINI_API_KEY: 'AQ.Ab8RN6LiZ-6hNVkTvYsw28_347GpIvgTysZQBEYKf5H_8HSxwg
+          GEMINI_API_KEY: AQ.Ab8RN6LiZ-6hNVkTvYsw28_347GpIvgTysZQBEYKf5H_8HSxwg
       - uses: actions/upload-artifact@v4
         with: { name: JARVISX-apk, path: app/build/outputs/apk/debug/app-debug.apk }
